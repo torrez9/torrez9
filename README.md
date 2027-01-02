@@ -129,7 +129,7 @@
   <img src="https://streak-stats.demolab.com/?user=torrez9&locale=es&theme=tokyonight&hide_border=true&background=0d1117&ring=a855f7&fire=818cf8&currStreakLabel=a855f7" height="175" alt="GitHub streak"/>
 </p>
 <p>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=torrez9&layout=compact&locale=es&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a855f7&icon_color=818cf8&text_color=94a3b8" height="175" alt="Top languages"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=torrez9&layout=compact&hide=smali&locale=es&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a855f7&icon_color=818cf8&text_color=94a3b8" height="175" alt="Top languages"/>
 </p>
 
 <picture>
