@@ -1,224 +1,166 @@
 <!-- markdownlint-disable MD033 MD041 -->
 <div align="center">
 
-  <!-- Header Banner -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/header.svg">
-    <img src="assets/header.png" width="100%" alt="Jose Torrez"/>
-  </picture>
+<p>
+  <a href="https://github.com/torrez9/torrez9/blob/Main/README.md"><img src="https://img.shields.io/badge/Español-activo-A855F7?style=flat-square" alt="Español"/></a>
+  <a href="https://github.com/torrez9/torrez9/blob/Main/README.en.md"><img src="https://img.shields.io/badge/English-switch-30363D?style=flat-square" alt="English"/></a>
+</p>
 
-  <br/>
+<img src="assets/header.svg" width="100%" alt="Jose Torrez"/>
 
-  <!-- Typing Dynamic Text Animation -->
-  <p align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=750&height=50&lines=Full-Stack+Developer+%26+Systems+Engineer;Laravel+%2B+Vue.js+%2B+Inertia.js+Specialist;DevOps+%26+Cloud+Infrastructure+Enthusiast;Building+scalable+and+reliable+software+solutions" alt="Typing Dynamic Animation"/>
-  </p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=750&height=50&lines=Desarrollador+Full-Stack+e+Ingeniero+en+Sistemas;Laravel+%2B+Vue.js+%2B+Inertia.js;Apasionado+por+DevOps+y+la+nube;Software+escalable+y+confiable" alt="Full-Stack Developer"/>
 
-  <!-- Quick Badges & Profile Metrics -->
-  <p align="center">
-    <a href="https://torrez9.github.io" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-Live%20Web-A855F7?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/>
-    </a>
-    <a href="mailto:darwincarballo82@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-    </a>
-    <a href="https://github.com/torrez9">
-      <img src="https://img.shields.io/github/followers/torrez9?label=Followers&style=for-the-badge&logo=github&color=6366F1&logoColor=white" alt="GitHub Followers"/>
-    </a>
-    <img src="https://komarev.com/ghpvc/?username=torrez9&label=Profile%20Views&color=7C3AED&style=for-the-badge" alt="Profile Views"/>
-    <img src="https://img.shields.io/badge/Location-Nicaragua-0EA5E9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
-    <img src="https://img.shields.io/badge/Degree-Systems%20Engineering-4338CA?style=for-the-badge&logo=codeforces&logoColor=white" alt="Systems Engineering"/>
-    <img src="https://img.shields.io/badge/Status-Available%20for%20Projects-10B981?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Status"/>
-    <a href="LICENSE">
-      <img src="https://img.shields.io/badge/License-MIT-8B5CF6?style=for-the-badge" alt="License MIT"/>
-    </a>
-  </p>
+<p>
+  <a href="https://torrez9.github.io"><img src="https://img.shields.io/badge/Portafolio-Ver%20sitio-A855F7?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:darwincarballo82@gmail.com"><img src="https://img.shields.io/badge/Correo-Escr%C3%ADbeme-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Estado-Disponible%20para%20proyectos-10B981?style=for-the-badge" alt="Status"/>
+</p>
+<p>
+  <img src="https://img.shields.io/github/followers/torrez9?label=Seguidores&style=flat-square&logo=github&color=6366F1" alt="Followers"/>
+  <img src="https://komarev.com/ghpvc/?username=torrez9&label=Visitas&color=7C3AED&style=flat-square" alt="Views"/>
+  <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Nicaragua-0EA5E9?style=flat-square&logo=googlemaps&logoColor=white" alt="Nicaragua"/>
+</p>
+
+<p>
+  <a href="#about">👨‍💻 Sobre mí</a> &nbsp;•&nbsp;
+  <a href="#stack">🛠️ Tecnologías</a> &nbsp;•&nbsp;
+  <a href="#projects">🚀 Proyectos</a> &nbsp;•&nbsp;
+  <a href="#stats">📊 Estadísticas</a> &nbsp;•&nbsp;
+  <a href="#contact">🤝 Contacto</a>
+</p>
 
 </div>
 
----
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt=""/></p>
 
-### About Me
+<a name="about"></a>
 
-```yaml
-developer:
-  name: Jose Torrez
-  title: Full-Stack Developer & DevOps Practitioner
-  education: Systems Engineering
-  origin: Nicaragua
-  passions:
-    - Designing high-availability backend systems
-    - Crafting fluid, reactive UI/UX interfaces
-    - Streamlining deployments with automated CI/CD
-    - Troubleshooting complex hardware & software challenges
+## 👨‍💻 Sobre mí
 
-current_focus:
-  core: ['Full-Stack Systems (Laravel + Vue.js/Inertia)', 'Mobile Apps (Kotlin)']
-  infrastructure: ['Docker Containerization', 'Cloud Deployment & Monitoring']
-  learning_horizon: ['Advanced Microservices', 'AI Integrations', 'Data Pipelines']
-```
+<p align="center">Hola, soy <b>Jose Torrez</b> 👋 Convierto ideas en sistemas que funcionan: desde la base de datos hasta la interfaz y el despliegue.</p>
 
----
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>💡 Lo que me apasiona</h3>
+<ul>
+<li>Backends de alta disponibilidad</li>
+<li>Interfaces fluidas y reactivas</li>
+<li>Despliegues automatizados con CI/CD</li>
+<li>Resolver retos de hardware y software</li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h3>🎯 En qué estoy enfocado</h3>
+<ul>
+<li><b>Core:</b> Laravel + Vue.js/Inertia</li>
+<li><b>Móvil:</b> apps con Kotlin</li>
+<li><b>Infraestructura:</b> Docker y nube</li>
+<li><b>Aprendiendo:</b> microservicios, IA y pipelines de datos</li>
+</ul>
+</td>
+</tr>
+</table>
 
-### Tech Stack & Ecosystem
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt=""/></p>
+
+<a name="stack"></a>
+
+## 🛠️ Tecnologías
+
+<div align="center">
+<table>
+<tr>
+<td><b>⚙️ Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,fastapi,dotnet,cs&theme=dark" height="40" alt="php, laravel, nodejs, python, fastapi, dotnet, cs"/></td>
+</tr>
+<tr>
+<td><b>🎨 Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=vue,react,js,ts,html,css,tailwind,bootstrap,vite&theme=dark" height="40" alt="vue, react, js, ts, html, css, tailwind, bootstrap, vite"/></td>
+</tr>
+<tr>
+<td><b>📱 Móvil</b></td>
+<td><img src="https://skillicons.dev/icons?i=kotlin,androidstudio,react&theme=dark" height="40" alt="kotlin, androidstudio, react"/></td>
+</tr>
+<tr>
+<td><b>🗄️ Bases de datos</b></td>
+<td><img src="https://skillicons.dev/icons?i=mysql,postgres,redis,mongodb,sqlite&theme=dark" height="40" alt="mysql, postgres, redis, mongodb, sqlite"/></td>
+</tr>
+<tr>
+<td><b>🚀 DevOps y nube</b></td>
+<td><img src="https://skillicons.dev/icons?i=docker,aws,nginx,linux,bash,githubactions,git&theme=dark" height="40" alt="docker, aws, nginx, linux, bash, githubactions, git"/></td>
+</tr>
+<tr>
+<td><b>🧰 Herramientas</b></td>
+<td><img src="https://skillicons.dev/icons?i=vscode,postman,figma,github&theme=dark" height="40" alt="vscode, postman, figma, github"/></td>
+</tr>
+</table>
+</div>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt=""/></p>
+
+<a name="projects"></a>
+
+## 🚀 Proyectos
+
+<p align="center">
+  <img src="assets/cards/mastercredit-es.svg" width="49%" alt="MasterCredit SA: Gestión integral de préstamos, pagos, contabilidad y tablas de amortización."/>
+  <img src="assets/cards/farmacia-es.svg" width="49%" alt="FarmaciaHarold: Administración de farmacia con punto de venta, inventario y facturación."/>
+</p>
+<p align="center">
+  <a href="https://github.com/torrez9/RecordatorioApp"><img src="assets/cards/recordatorio-es.svg" width="49%" alt="RecordatorioApp: App Android de recordatorios con notificaciones exactas y widget de inicio."/></a>
+  <a href="https://github.com/torrez9/Sistema-de-Tickets"><img src="assets/cards/tickets-es.svg" width="49%" alt="Sistema de Tickets: Control de abonos de facturas y tickets para impresoras térmicas de 80 mm."/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/torrez9/FerreteriaIA"><img src="assets/cards/ferreteria-es.svg" width="49%" alt="Ferretería IA: Ventas e inventario con predicción de demanda y componentes de IA."/></a>
+  <a href="https://github.com/torrez9/Streamlit-Cloud"><img src="assets/cards/netsec-es.svg" width="49%" alt="Detección de Intrusiones: Detección de intrusiones en redes con clustering y redes neuronales."/></a>
+</p>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt=""/></p>
+
+<a name="stats"></a>
+
+## 📊 Estadísticas
 
 <div align="center">
 
-#### Backend & Architecture
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,fastapi,kotlin&theme=dark" alt="Backend Technologies" />
+<p>
+  <img src="https://github-stats-extended.vercel.app/api?username=torrez9&show_icons=true&count_private=true&locale=es&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a855f7&icon_color=818cf8&text_color=94a3b8" height="175" alt="GitHub stats"/>
+  <img src="https://streak-stats.demolab.com/?user=torrez9&locale=es&theme=tokyonight&hide_border=true&background=0d1117&ring=a855f7&fire=818cf8&currStreakLabel=a855f7" height="175" alt="GitHub streak"/>
+</p>
+<p>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=torrez9&layout=compact&locale=es&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a855f7&icon_color=818cf8&text_color=94a3b8" height="175" alt="Top languages"/>
 </p>
 
-#### Frontend & User Interface
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/torrez9/torrez9/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/torrez9/torrez9/output/github-contribution-grid-snake.svg">
+  <img src="https://raw.githubusercontent.com/torrez9/torrez9/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Serpiente de contribuciones"/>
+</picture>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vue,react,js,ts,html,css,tailwind,bootstrap,vite&theme=dark" alt="Frontend Technologies" />
-</p>
-
-#### Mobile Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,kotlin,androidstudio&theme=dark" alt="Mobile Development" />
-</p>
-
-#### Databases & Caching
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,mongodb,sqlite&theme=dark" alt="Databases" />
-</p>
-
-#### DevOps, Cloud & Environments
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,aws,nginx,linux,bash,githubactions,git&theme=dark" alt="DevOps & Tools" />
-</p>
-
-#### Tools & Development Workflow
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,postman,figma,github&theme=dark" alt="Tools" />
-</p>
+<img src="https://gitcolors.vercel.app/api/svg?username=torrez9&theme=dark&color=a855f7" width="100%" alt="Contribution graph"/>
 
 </div>
 
----
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt=""/></p>
 
-### Featured Projects
+<a name="contact"></a>
 
-| Project | Description | Tech Stack | Status |
-| :--- | :--- | :--- | :---: |
-| **[MasterCredit SA](https://github.com/torrez9)** | Comprehensive loan, payment, accounting, and amortization management system. | `Laravel` `Vue.js` `MySQL` `Tailwind` | `Production` |
-| **[FarmaciaHarold](https://github.com/torrez9)** | Pharmacy administration platform, POS inventory management, and billing system. | `Laravel` `Inertia.js` `MySQL` | `Production` |
-| **[RecordatorioApp](https://github.com/torrez9/RecordatorioApp)** | Real-time smart notifications, scheduling, and reminder mobile solution. | `Kotlin` `Android` `SQLite` | `Active` |
-| **[Sistema-de-Tickets](https://github.com/torrez9/Sistema-de-Tickets)** | Customer support ticketing system with status tracking and resolution workflows. | `PHP` `Laravel` `MySQL` | `Active` |
-| **[FerreteriaIA](https://github.com/torrez9/FerreteriaIA)** | Hardware store stock control, quotation generator, and intelligent supplier management. | `PHP` `Laravel` `MySQL` | `Completed` |
-| **[Streamlit-Cloud](https://github.com/torrez9/Streamlit-Cloud)** | Cloud data exploration and analytical dashboard application. | `Python` `Streamlit` `Pandas` | `Active` |
+## 🤝 Contacto
 
 <div align="center">
 
-  <table border="0">
-    <tr>
-      <td align="center">
-        <a href="https://github.com/torrez9/RecordatorioApp">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=torrez9&repo=RecordatorioApp&theme=tokyonight&hide_border=true&bg_color=0b0f19&title_color=a855f7&icon_color=818cf8&text_color=94a3b8" alt="RecordatorioApp Pin" />
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://github.com/torrez9/Sistema-de-Tickets">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=torrez9&repo=Sistema-de-Tickets&theme=tokyonight&hide_border=true&bg_color=0b0f19&title_color=a855f7&icon_color=818cf8&text_color=94a3b8" alt="Sistema de Tickets Pin" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/torrez9/FerreteriaIA">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=torrez9&repo=FerreteriaIA&theme=tokyonight&hide_border=true&bg_color=0b0f19&title_color=a855f7&icon_color=818cf8&text_color=94a3b8" alt="FerreteriaIA Pin" />
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://github.com/torrez9/Streamlit-Cloud">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=torrez9&repo=Streamlit-Cloud&theme=tokyonight&hide_border=true&bg_color=0b0f19&title_color=a855f7&icon_color=818cf8&text_color=94a3b8" alt="Streamlit Cloud Pin" />
-        </a>
-      </td>
-    </tr>
-  </table>
+<p><b>¿Tienes un proyecto en mente?</b> Hablemos y hagámoslo realidad.</p>
+
+<p>
+  <a href="mailto:darwincarballo82@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="gmail"/></a>
+  <a href="https://www.linkedin.com/in/darwin-torrez-8b46a9382/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"/></a>
+  <a href="https://github.com/torrez9"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="github"/></a>
+  <a href="https://torrez9.github.io"><img src="https://img.shields.io/badge/Portafolio-Ver%20sitio-7C3AED?style=for-the-badge&logo=firefox&logoColor=white" alt="firefox"/></a>
+</p>
+
+<sub>Este repositorio es de código abierto bajo la <a href="LICENSE">Licencia MIT</a>.</sub>
 
 </div>
 
----
-
-### GitHub Activity & Analytics
-
-<div align="center">
-
-  <table border="0">
-    <tr>
-      <td align="center">
-        <a href="https://github.com/torrez9">
-          <img src="https://github-stats-extended.vercel.app/api?username=torrez9&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=a855f7&icon_color=818cf8&text_color=94a3b8&bg_color=0b0f19" height="175" alt="Jose GitHub Stats"/>
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://github.com/torrez9">
-          <img src="https://streak-stats.demolab.com/?user=torrez9&theme=tokyonight&hide_border=true&ring=a855f7&fire=818cf8&currStreakLabel=a855f7&sideNums=94a3b8&sideLabels=94a3b8&background=0b0f19" height="175" alt="Jose Streak Stats"/>
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <a href="https://github.com/torrez9">
-          <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=torrez9&layout=compact&theme=tokyonight&hide_border=true&title_color=a855f7&text_color=94a3b8&bg_color=0b0f19" height="175" alt="Top Languages"/>
-        </a>
-      </td>
-    </tr>
-  </table>
-
-  <br/>
-
-  <!-- Snake Contribution Matrix -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/torrez9/torrez9/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/torrez9/torrez9/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/torrez9/torrez9/output/github-contribution-grid-snake-dark.svg" width="100%">
-  </picture>
-
-  <br/>
-
-  <!-- Activity Contribution Graph -->
-  <a href="https://github.com/torrez9">
-    <img src="https://gitcolors.vercel.app/api/svg?username=torrez9&theme=dark&color=a855f7" width="100%" alt="Jose's Contribution Graph"/>
-  </a>
-
-</div>
-
----
-
-### Connect With Me
-
-<div align="center">
-
-  <a href="mailto:darwincarballo82@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/torrez9" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/darwin-torrez-8b46a9382/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  &nbsp;
-  <a href="https://torrez9.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio Badge"/>
-  </a>
-
-</div>
-
----
-
-### License
-
-This repository is open-source and licensed under the [MIT License](LICENSE).
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt=""/>

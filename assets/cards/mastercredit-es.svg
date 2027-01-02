@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="180" viewBox="0 0 440 180" role="img" aria-label="MasterCredit SA">
+<rect x="1" y="1" width="438" height="178" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<rect x="22" y="1" width="80" height="4" rx="2" fill="#a855f7"/>
+<text x="22" y="40" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#f0f6fc">MasterCredit SA</text>
+<circle cx="28" cy="61" r="4" fill="#10b981"/>
+<text x="38" y="65" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#10b981">Producción</text>
+<text x="418" y="65" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">Repositorio privado</text>
+<text x="22" y="92" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9da7b3">Gestión integral de préstamos, pagos, contabilidad y</text>
+<text x="22" y="112" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9da7b3">tablas de amortización.</text>
+<rect x="22" y="142" width="65" height="22" rx="11" fill="#a855f7" fill-opacity="0.15" stroke="#a855f7" stroke-opacity="0.55"/>
+<text x="54.5" y="157" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#e6edf3">Laravel</text>
+<rect x="95" y="142" width="58" height="22" rx="11" fill="#a855f7" fill-opacity="0.15" stroke="#a855f7" stroke-opacity="0.55"/>
+<text x="124.0" y="157" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#e6edf3">Vue.js</text>
+<rect x="161" y="142" width="52" height="22" rx="11" fill="#a855f7" fill-opacity="0.15" stroke="#a855f7" stroke-opacity="0.55"/>
+<text x="187.0" y="157" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#e6edf3">MySQL</text>
+<rect x="221" y="142" width="72" height="22" rx="11" fill="#a855f7" fill-opacity="0.15" stroke="#a855f7" stroke-opacity="0.55"/>
+<text x="257.0" y="157" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#e6edf3">Tailwind</text>
+</svg>

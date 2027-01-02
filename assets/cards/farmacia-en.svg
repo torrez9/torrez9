@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="180" viewBox="0 0 440 180" role="img" aria-label="FarmaciaHarold">
+<rect x="1" y="1" width="438" height="178" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<rect x="22" y="1" width="80" height="4" rx="2" fill="#10b981"/>
+<text x="22" y="40" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#f0f6fc">FarmaciaHarold</text>
+<circle cx="28" cy="61" r="4" fill="#10b981"/>
+<text x="38" y="65" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#10b981">Production</text>
+<text x="418" y="65" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">Private repository</text>
+<text x="22" y="92" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9da7b3">Pharmacy administration with point of sale, inventory</text>
+<text x="22" y="112" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9da7b3">and billing.</text>
+<rect x="22" y="142" width="65" height="22" rx="11" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-opacity="0.55"/>
+<text x="54.5" y="157" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#e6edf3">Laravel</text>
+<rect x="95" y="142" width="86" height="22" rx="11" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-opacity="0.55"/>
+<text x="138.0" y="157" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#e6edf3">Inertia.js</text>
+<rect x="189" y="142" width="52" height="22" rx="11" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-opacity="0.55"/>
+<text x="215.0" y="157" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#e6edf3">MySQL</text>
+</svg>
