@@ -24,7 +24,6 @@
 <p>
   <a href="#about">Sobre mí</a> &nbsp;•&nbsp;
   <a href="#stack">Tecnologías</a> &nbsp;•&nbsp;
-  <a href="#projects">Proyectos</a> &nbsp;•&nbsp;
   <a href="#stats">Estadísticas</a> &nbsp;•&nbsp;
   <a href="#contact">Contacto</a>
 </p>
@@ -96,25 +95,6 @@
 </tr>
 </table>
 </div>
-
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt=""/></p>
-
-<a name="projects"></a>
-
-## Proyectos
-
-<p align="center">
-  <img src="assets/cards/mastercredit-es.svg" width="49%" alt="MasterCredit SA: Gestión integral de préstamos, pagos, contabilidad y tablas de amortización."/>
-  <img src="assets/cards/farmacia-es.svg" width="49%" alt="FarmaciaHarold: Administración de farmacia con punto de venta, inventario y facturación."/>
-</p>
-<p align="center">
-  <a href="https://github.com/torrez9/RecordatorioApp"><img src="assets/cards/recordatorio-es.svg" width="49%" alt="RecordatorioApp: App Android de recordatorios con notificaciones exactas y widget de inicio."/></a>
-  <a href="https://github.com/torrez9/Sistema-de-Tickets"><img src="assets/cards/tickets-es.svg" width="49%" alt="Sistema de Tickets: Control de abonos de facturas y tickets para impresoras térmicas de 80 mm."/></a>
-</p>
-<p align="center">
-  <a href="https://github.com/torrez9/FerreteriaIA"><img src="assets/cards/ferreteria-es.svg" width="49%" alt="Ferretería IA: Ventas e inventario con predicción de demanda y componentes de IA."/></a>
-  <a href="https://github.com/torrez9/Streamlit-Cloud"><img src="assets/cards/netsec-es.svg" width="49%" alt="Detección de Intrusiones: Detección de intrusiones en redes con clustering y redes neuronales."/></a>
-</p>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt=""/></p>
 
