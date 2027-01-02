@@ -22,11 +22,11 @@
 </p>
 
 <p>
-  <a href="#about">👨‍💻 Sobre mí</a> &nbsp;•&nbsp;
-  <a href="#stack">🛠️ Tecnologías</a> &nbsp;•&nbsp;
-  <a href="#projects">🚀 Proyectos</a> &nbsp;•&nbsp;
-  <a href="#stats">📊 Estadísticas</a> &nbsp;•&nbsp;
-  <a href="#contact">🤝 Contacto</a>
+  <a href="#about">Sobre mí</a> &nbsp;•&nbsp;
+  <a href="#stack">Tecnologías</a> &nbsp;•&nbsp;
+  <a href="#projects">Proyectos</a> &nbsp;•&nbsp;
+  <a href="#stats">Estadísticas</a> &nbsp;•&nbsp;
+  <a href="#contact">Contacto</a>
 </p>
 
 </div>
@@ -35,14 +35,14 @@
 
 <a name="about"></a>
 
-## 👨‍💻 Sobre mí
+## Sobre mí
 
-<p align="center">Hola, soy <b>Jose Torrez</b> 👋 Convierto ideas en sistemas que funcionan: desde la base de datos hasta la interfaz y el despliegue.</p>
+<p align="center">Hola, soy <b>Jose Torrez</b>. Convierto ideas en sistemas que funcionan: desde la base de datos hasta la interfaz y el despliegue.</p>
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<h3>💡 Lo que me apasiona</h3>
+<h3>Lo que me apasiona</h3>
 <ul>
 <li>Backends de alta disponibilidad</li>
 <li>Interfaces fluidas y reactivas</li>
@@ -51,7 +51,7 @@
 </ul>
 </td>
 <td width="50%" valign="top">
-<h3>🎯 En qué estoy enfocado</h3>
+<h3>En qué estoy enfocado</h3>
 <ul>
 <li><b>Core:</b> Laravel + Vue.js/Inertia</li>
 <li><b>Móvil:</b> apps con Kotlin</li>
@@ -66,32 +66,32 @@
 
 <a name="stack"></a>
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 <div align="center">
 <table>
 <tr>
-<td><b>⚙️ Backend</b></td>
+<td><b>Backend</b></td>
 <td><img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,fastapi,dotnet,cs&theme=dark" height="40" alt="php, laravel, nodejs, python, fastapi, dotnet, cs"/></td>
 </tr>
 <tr>
-<td><b>🎨 Frontend</b></td>
+<td><b>Frontend</b></td>
 <td><img src="https://skillicons.dev/icons?i=vue,react,js,ts,html,css,tailwind,bootstrap,vite&theme=dark" height="40" alt="vue, react, js, ts, html, css, tailwind, bootstrap, vite"/></td>
 </tr>
 <tr>
-<td><b>📱 Móvil</b></td>
+<td><b>Móvil</b></td>
 <td><img src="https://skillicons.dev/icons?i=kotlin,androidstudio,react&theme=dark" height="40" alt="kotlin, androidstudio, react"/></td>
 </tr>
 <tr>
-<td><b>🗄️ Bases de datos</b></td>
+<td><b>Bases de datos</b></td>
 <td><img src="https://skillicons.dev/icons?i=mysql,postgres,redis,mongodb,sqlite&theme=dark" height="40" alt="mysql, postgres, redis, mongodb, sqlite"/></td>
 </tr>
 <tr>
-<td><b>🚀 DevOps y nube</b></td>
+<td><b>DevOps y nube</b></td>
 <td><img src="https://skillicons.dev/icons?i=docker,aws,nginx,linux,bash,githubactions,git&theme=dark" height="40" alt="docker, aws, nginx, linux, bash, githubactions, git"/></td>
 </tr>
 <tr>
-<td><b>🧰 Herramientas</b></td>
+<td><b>Herramientas</b></td>
 <td><img src="https://skillicons.dev/icons?i=vscode,postman,figma,github&theme=dark" height="40" alt="vscode, postman, figma, github"/></td>
 </tr>
 </table>
@@ -101,7 +101,7 @@
 
 <a name="projects"></a>
 
-## 🚀 Proyectos
+## Proyectos
 
 <p align="center">
   <img src="assets/cards/mastercredit-es.svg" width="49%" alt="MasterCredit SA: Gestión integral de préstamos, pagos, contabilidad y tablas de amortización."/>
@@ -120,7 +120,7 @@
 
 <a name="stats"></a>
 
-## 📊 Estadísticas
+## Estadísticas
 
 <div align="center">
 
@@ -146,7 +146,7 @@
 
 <a name="contact"></a>
 
-## 🤝 Contacto
+## Contacto
 
 <div align="center">
 
