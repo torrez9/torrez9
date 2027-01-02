@@ -118,7 +118,6 @@
   <img src="https://raw.githubusercontent.com/torrez9/torrez9/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Serpiente de contribuciones"/>
 </picture>
 
-<img src="https://gitcolors.vercel.app/api/svg?username=torrez9&theme=dark&color=a855f7" width="100%" alt="Contribution graph"/>
 
 </div>
 
